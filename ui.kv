@@ -1,0 +1,42 @@
+<StudyTimerApp>:
+    orientation: "vertical"
+    padding: 20
+    spacing: 20
+
+    BoxLayout:
+        size_hint_y: None
+        height: "40dp"
+        spacing: 10
+        Label:
+            text: "Study (min):"
+        TextInput:
+            id: study_input
+            text: "25"
+            input_filter: "int"
+
+    BoxLayout:
+        size_hint_y: None
+        height: "40dp"
+        spacing: 10
+        Label:
+            text: "Break (min):"
+        TextInput:
+            id: break_input
+            text: "5"
+            input_filter: "int"
+
+    Label:
+        id: timer_label
+        text: "00:00"
+        font_size: 50
+
+    BoxLayout:
+        size_hint_y: None
+        height: "50dp"
+        spacing: 10
+        Button:
+            text: "Start"
+            on_press: root.start_timer()
+        Button:
+            text: "Stop"
+            on_press: root.stop_timer()
